@@ -1,0 +1,66 @@
+# Environnements virtuels
+
+env/
+
+
+# Fichiers Python compilés
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Fichiers de configuration sensibles
+
+.streamlit/secrets.toml
+
+# Fichiers d'environnement
+
+.env
+.env.*
+
+# Logs
+
+*.log
+
+# Fichiers système
+
+.DS_Store
+Thumbs.db
+
+# Dossiers IDE / éditeurs
+
+.vscode/
+.idea/
+
+# Fichiers Jupyter (si utilisés)
+
+.ipynb_checkpoints/
+
+# Fichiers temporaires
+
+*.tmp
+*.swp
+
+# Build / distribution
+
+build/
+dist/
+*.egg-info/
+
+# Cache
+
+.cache/
+
+# SQLite (au cas où)
+
+*.sqlite3
+
+# Tests / coverage
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Fichiers Streamlit cache
+
+.streamlit/cache/
